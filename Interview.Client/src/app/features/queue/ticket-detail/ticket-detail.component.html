@@ -1,0 +1,30 @@
+<div class="min-h-screen bg-gray-100 flex items-center justify-center p-4">
+  <div class="w-full max-w-4xl bg-white border-2 border-black overflow-hidden shadow-xl">
+    <!-- Header -->
+    <div class="bg-[#10b981] text-black py-1 text-center text-xs font-bold border-b-2 border-black">
+      IT 05-2
+    </div>
+
+    <!-- Content -->
+    <div class="flex flex-col items-center justify-center py-12 gap-6 text-center">
+      <h2 class="text-3xl font-bold text-black">
+        หมายเลขคิว
+      </h2>
+
+      <div class="text-[180px] font-bold text-black leading-none my-4">
+        {{ ticket?.queueNumber }}
+      </div>
+
+      <div class="text-lg font-bold text-black mb-6">
+        วันที่ : {{ (ticket?.createdAt || currentDateTime) | date:'dd/MM/yyyy' }} เวลา {{ (ticket?.createdAt || currentDateTime) | date:'HH:mm' }} น.
+      </div>
+
+      <button
+        (click)="navigateToRequestPage()"
+        class="bg-[#4472c4] text-white px-10 py-3 rounded-xl text-lg font-bold shadow hover:brightness-110 active:scale-95 transition-all"
+      >
+        กลับไปหน้ารับบัตรคิว
+      </button>
+    </div>
+  </div>
+</div>

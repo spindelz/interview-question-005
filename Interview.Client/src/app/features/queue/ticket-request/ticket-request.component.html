@@ -1,0 +1,27 @@
+<div class="min-h-screen bg-gray-100 flex items-center justify-center p-4">
+  <div class="w-full max-w-4xl bg-white border-2 border-black overflow-hidden shadow-xl">
+    <!-- Header -->
+    <div class="bg-[#10b981] text-black py-1 text-center text-xs font-bold border-b-2 border-black">
+      IT 05-1
+    </div>
+
+    <!-- Content -->
+    <div class="flex flex-col items-center justify-center py-20 gap-24">
+      <!-- Big Button -->
+      <button
+        (click)="requestTicket()"
+        class="bg-[#4472c4] text-white px-16 py-10 rounded-[40px] text-7xl font-bold shadow-xl hover:brightness-110 active:scale-95 transition-all"
+      >
+        รับบัตรคิว
+      </button>
+
+      <!-- Small Button -->
+      <button
+        (click)="navigateToResetPage()"
+        class="bg-[#a5a5a5] text-white px-12 py-3 rounded-xl text-2xl font-bold shadow hover:brightness-110 active:scale-95 transition-all"
+      >
+        ล้างคิว
+      </button>
+    </div>
+  </div>
+</div>
